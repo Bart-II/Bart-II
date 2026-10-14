@@ -1,9 +1,18 @@
-### 
+## About
+
+![Information Security](https://img.shields.io/static/v1?style=for-the-badge&message=Information+Security&color=1D99F3&label=)
+![Governance](https://img.shields.io/static/v1?style=for-the-badge&message=Governance&color=1D99F3&label=)
+![Netherlands](https://img.shields.io/static/v1?style=for-the-badge&message=Netherlands&color=AE1C28&label=)
 
 ## Operating System
 
-![Arch Linux](https://img.shields.io/static/v1?style=for-the-badge&message=Arch+Bash&color=1D99F3&logo=arch-linux&logoColor=FFFFFF&label=)
-![KDE](https://img.shields.io/static/v1?style=for-the-badge&message=KDE&color=1D99F3&logo=KDE&logoColor=FFFFFF&label=)
+![Arch-Based Linux](https://img.shields.io/static/v1?style=for-the-badge&message=Arch-Based+Linux&color=1793D1&logo=arch-linux&logoColor=FFFFFF&label=)
+![Debian](https://img.shields.io/static/v1?style=for-the-badge&message=Debian&color=A81D33&logo=debian&logoColor=FFFFFF&label=)
+![Ubuntu Server](https://img.shields.io/static/v1?style=for-the-badge&message=Ubuntu+Server&color=E95420&logo=ubuntu&logoColor=FFFFFF&label=)
+![RHEL](https://img.shields.io/static/v1?style=for-the-badge&message=RHEL&color=EE0000&logo=redhat&logoColor=FFFFFF&label=)
+![KDE](https://img.shields.io/static/v1?style=for-the-badge&message=KDE&color=1D99F3&logo=kde&logoColor=FFFFFF&label=)
+![GNOME](https://img.shields.io/static/v1?style=for-the-badge&message=GNOME&color=4A86CF&logo=gnome&logoColor=FFFFFF&label=)
+![Hyprland](https://img.shields.io/static/v1?style=for-the-badge&message=Hyprland&color=58E1FF&logo=hyprland&logoColor=000000&label=)
 
 ## Languages
 
@@ -36,4 +45,37 @@
 ![NumPy](https://img.shields.io/static/v1?style=for-the-badge&message=NumPy&color=013243&logo=NumPy&logoColor=FFFFFF&label=)
 ![OBS Studio](https://img.shields.io/static/v1?style=for-the-badge&message=OBS+Studio&color=302E31&logo=OBS+Studio&logoColor=FFFFFF&label=)
 ![pandas](https://img.shields.io/static/v1?style=for-the-badge&message=pandas&color=150458&logo=pandas&logoColor=FFFFFF&label=)
+![gdb](https://img.shields.io/static/v1?style=for-the-badge&message=gdb&color=A42E2B&logo=gnu&logoColor=FFFFFF&label=)
 ![Wireshark](https://img.shields.io/static/v1?style=for-the-badge&message=Wireshark&color=1679A7&logo=Wireshark&logoColor=FFFFFF&label=)
+
+## Security Tools
+
+![Nmap](https://img.shields.io/static/v1?style=for-the-badge&message=Nmap&color=007808&label=)
+![Metasploit](https://img.shields.io/static/v1?style=for-the-badge&message=Metasploit&color=2A2A2A&logo=metasploit&logoColor=FFFFFF&label=)
+![Burp Suite](https://img.shields.io/static/v1?style=for-the-badge&message=Burp+Suite&color=FF6633&logo=portswigger&logoColor=FFFFFF&label=)
+![Ghidra](https://img.shields.io/static/v1?style=for-the-badge&message=Ghidra&color=B22222&label=)
+![sqlmap](https://img.shields.io/static/v1?style=for-the-badge&message=sqlmap&color=007808&label=)
+![John the Ripper](https://img.shields.io/static/v1?style=for-the-badge&message=John+the+Ripper&color=007808&label=)
+![DirBuster](https://img.shields.io/static/v1?style=for-the-badge&message=DirBuster&color=007808&label=)
+![Ncrack](https://img.shields.io/static/v1?style=for-the-badge&message=Ncrack&color=007808&label=)
+![CTF](https://img.shields.io/static/v1?style=for-the-badge&message=CTF&color=1D99F3&label=)
+
+## AI & Machine Learning
+
+![Ollama](https://img.shields.io/static/v1?style=for-the-badge&message=Ollama&color=000000&logo=ollama&logoColor=FFFFFF&label=)
+![Hugging Face](https://img.shields.io/static/v1?style=for-the-badge&message=Hugging+Face&color=FFD21E&logo=huggingface&logoColor=000000&label=)
+![PyTorch](https://img.shields.io/static/v1?style=for-the-badge&message=PyTorch&color=EE4C2C&logo=pytorch&logoColor=FFFFFF&label=)
+![TensorFlow](https://img.shields.io/static/v1?style=for-the-badge&message=TensorFlow&color=FF6F00&logo=tensorflow&logoColor=FFFFFF&label=)
+![scikit-learn](https://img.shields.io/static/v1?style=for-the-badge&message=scikit--learn&color=F7931E&logo=scikitlearn&logoColor=FFFFFF&label=)
+![Mistral](https://img.shields.io/static/v1?style=for-the-badge&message=Mistral&color=FA520F&logo=mistralai&logoColor=FFFFFF&label=)
+![Gemini](https://img.shields.io/static/v1?style=for-the-badge&message=Gemini&color=8E75B2&logo=googlegemini&logoColor=FFFFFF&label=)
+![Claude](https://img.shields.io/static/v1?style=for-the-badge&message=Claude&color=D97757&logo=anthropic&logoColor=FFFFFF&label=)
+![QLoRA](https://img.shields.io/static/v1?style=for-the-badge&message=QLoRA&color=007808&label=)
+![RAG](https://img.shields.io/static/v1?style=for-the-badge&message=RAG&color=007808&label=)
+
+## Governance
+
+![ISO 27000](https://img.shields.io/static/v1?style=for-the-badge&message=ISO+27000&color=007808&label=)
+![Incident Response](https://img.shields.io/static/v1?style=for-the-badge&message=Incident+Response&color=007808&label=)
+![OWASP](https://img.shields.io/static/v1?style=for-the-badge&message=OWASP&color=000000&logo=owasp&logoColor=FFFFFF&label=)
+![Scrum](https://img.shields.io/static/v1?style=for-the-badge&message=Scrum&color=007808&label=)
